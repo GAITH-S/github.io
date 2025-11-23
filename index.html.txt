@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>نموذج استدعاء</title>
+<style>
+body {
+font-family: "Tahoma", sans-serif;
+background: #f5f5f5;
+margin: 0;
+padding: 0;
+}
+
+.container {
+max-width: 450px;
+margin: 40px auto;
+background: #fff;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+margin: 0 0 20px;
+text-align: center;
+}
+
+label {
+display: block;
+margin: 12px 0 6px;
+}
+
+input, select {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 8px;
+font-size: 15px;
+}
+
+button {
+margin-top: 20px;
+width: 100%;
+padding: 12px;
+background: #2196f3;
+border: none;
+color: #fff;
+border-radius: 8px;
+cursor: pointer;
+font-size: 16px;
+}
+
+button:hover {
+background: #1976d2;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>نموذج استدعاء</h2>
+
+<label>الاسم الكامل:</label>
+<input type="text" placeholder="اكتب اسمك هنا" />
+
+<label>رقم الهوية:</label>
+<input type="number" placeholder="مثال: 1234567890" />
+
+<label>سبب الاستدعاء:</label>
+<select>
+<option>اختر السبب</option>
+<option>مراجعة بيانات</option>
+<option>تأكيد طلب</option>
+<option>بلاغ أو شكوى</option>
+</select>
+
+<label>رقم الهاتف:</label>
+<input type="text" placeholder="05xxxxxxxx" />
+
+<button>إرسال</button>
+</div>
+</body>
+</html>
